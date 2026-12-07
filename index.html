@@ -5,20 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gafni's Homebrew</title>
   <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
     body {
       font-family: system-ui, -apple-system, sans-serif;
-      max-width: 720px;
-      margin: 4rem auto;
-      padding: 0 1.5rem;
-      line-height: 1.6;
+      background-color: #ffffff;
       color: #222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.5rem;
+      text-align: center;
     }
-    h1 { margin-bottom: 0.5rem; }
-    p { color: #555; }
+    .hero-img {
+      max-width: 560px;
+      width: 100%;
+      height: auto;
+      margin-bottom: 1.5rem;
+    }
+    p {
+      font-size: 1.125rem;
+      color: #555;
+      max-width: 480px;
+      line-height: 1.6;
+    }
   </style>
 </head>
 <body>
-  <h1>Gafni's Homebrew</h1>
-  <p>Welcome! This site is hosted on GitHub Pages at <strong>gafnishomebrew.net</strong>.</p>
+  <img src="gafnis-homebrew.jpg" alt="Gafni's Homebrew" class="hero-img" />
+  <p>Brewing something new. Check back soon!</p>
 </body>
 </html>
