@@ -3,41 +3,249 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gafni's Homebrew</title>
+  <title>Gafni's Homebrew — Downloads</title>
   <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --border: #e2e6ec;
+      --text: #1c2128;
+      --muted: #59636e;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --badge-pdf-bg: #fee2e2;
+      --badge-pdf-text: #991b1b;
+      --badge-stl-bg: #dbeafe;
+      --badge-stl-text: #1e40af;
+      --badge-meta-bg: #f1f4f8;
+      --badge-meta-text: #475569;
+    }
+
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
+
     body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background-color: #ffffff;
-      color: #222;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
       padding: 2rem 1.5rem;
       text-align: center;
     }
-    .hero-img {
-      max-width: 560px;
+
+    .logo {
+      max-width: 320px;
       width: 100%;
       height: auto;
-      margin-bottom: 1.5rem;
+      display: block;
+      margin: 0 auto 0.75rem;
     }
-    p {
-      font-size: 1.125rem;
-      color: #555;
-      max-width: 480px;
-      line-height: 1.6;
+
+    .tagline {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 860px;
+      width: 100%;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      flex: 1;
+    }
+
+    .project-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .project-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .project-header h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    .project-desc {
+      color: var(--muted);
+      font-size: 0.925rem;
+      margin-top: 0.25rem;
+      width: 100%;
+    }
+
+    .file-list {
+      list-style: none;
+    }
+
+    .file-item {
+      padding: 1.15rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .file-item:last-child {
+      border-bottom: none;
+    }
+
+    .file-info {
+      flex: 1 1 320px;
+    }
+
+    .file-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .file-title {
+      font-weight: 600;
+      font-size: 1.025rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+    }
+
+    .badge-pdf {
+      background-color: var(--badge-pdf-bg);
+      color: var(--badge-pdf-text);
+    }
+
+    .badge-stl {
+      background-color: var(--badge-stl-bg);
+      color: var(--badge-stl-text);
+    }
+
+    .badge-meta {
+      background-color: var(--badge-meta-bg);
+      color: var(--badge-meta-text);
+      font-weight: 600;
+    }
+
+    .file-description {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .file-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
     }
   </style>
 </head>
 <body>
-  <img src="gafnis-homebrew.jpg" alt="Gafni's Homebrew" class="hero-img" />
-  <p>Brewing something new. Check back soon!</p>
+  <header>
+    <img src="gafnis-homebrew.jpg" alt="Gafni's Homebrew" class="logo" />
+    <p class="tagline">Tabletop STLs, reference sheets, and homebrew downloads organized by project.</p>
+  </header>
+
+  <main>
+    <section class="project-card" id="battle-hulks">
+      <div class="project-header">
+        <h2>Battle Hulks</h2>
+        <p class="project-desc">Quick reference cards and accessories for Battle Hulks.</p>
+      </div>
+      <ul class="file-list">
+        <li class="file-item">
+          <div class="file-info">
+            <div class="file-title-row">
+              <span class="file-title">Base Game Quick Reference Sheet (A5)</span>
+              <span class="badge badge-pdf">PDF</span>
+              <span class="badge badge-meta">2 Pages</span>
+              <span class="badge badge-meta">1.2 MB</span>
+            </div>
+            <p class="file-description">
+              Double-sided A5 reference card (Front &amp; Back) covering the core turn sequence, action economy, movement &amp; ramming, combat resolution, weapons, equipment, and heat check table.
+            </p>
+          </div>
+          <div class="file-actions">
+            <a href="downloads/battle-hulks/battle-hulks-base-game-quick-reference-a5.pdf" target="_blank" rel="noopener" class="btn btn-secondary">View</a>
+            <a href="downloads/battle-hulks/battle-hulks-base-game-quick-reference-a5.pdf" download class="btn btn-primary">Download</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Gafni's Homebrew &middot; gafnishomebrew.net
+  </footer>
 </body>
 </html>
