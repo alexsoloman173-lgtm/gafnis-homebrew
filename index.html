@@ -81,9 +81,23 @@
       border-bottom: 1px solid var(--border);
       display: flex;
       flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 0.5rem;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .project-thumb {
+      width: 180px;
+      height: 128px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+      flex-shrink: 0;
+      background-color: var(--bg);
+    }
+
+    .project-header-text {
+      flex: 1 1 260px;
     }
 
     .project-header h2 {
@@ -95,7 +109,6 @@
       color: var(--muted);
       font-size: 0.925rem;
       margin-top: 0.25rem;
-      width: 100%;
     }
 
     .file-list {
@@ -219,8 +232,13 @@
   <main>
     <section class="project-card" id="battle-hulks">
       <div class="project-header">
-        <h2>Battle Hulks</h2>
-        <p class="project-desc">Quick reference cards and accessories for Battle Hulks.</p>
+        <a href="downloads/battle-hulks/battle-hulks-base-game-quick-reference-a5.pdf" target="_blank" rel="noopener">
+          <img src="downloads/battle-hulks/thumb.jpg" alt="Battle Hulks Quick Reference preview" class="project-thumb" />
+        </a>
+        <div class="project-header-text">
+          <h2>Battle Hulks</h2>
+          <p class="project-desc">Quick reference cards and accessories for Battle Hulks.</p>
+        </div>
       </div>
       <ul class="file-list">
         <li class="file-item">
